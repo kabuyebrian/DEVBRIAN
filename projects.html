@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Kabuye Brian</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&family=Barlow:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Custom cursor removed to restore default pointer -->
+
+<!-- ═══════════ NAVBAR ═══════════ -->
+<nav id="navbar">
+  <div class="nav-logo-wrap" onclick="window.location.href='index.html'">
+    <svg class="nav-logo-svg" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="40,4 72,22 72,58 40,76 8,58 8,22"
+        fill="#0D1526" stroke="#D4A843" stroke-width="2.5"/>
+      <line x1="72" y1="40" x2="80" y2="40" stroke="#D4A843" stroke-width="2"/>
+      <circle cx="80" cy="40" r="3" fill="#D4A843"/>
+      <line x1="8"  y1="40" x2="0"  y2="40" stroke="#D4A843" stroke-width="2"/>
+      <circle cx="0"  cy="40" r="3" fill="#D4A843"/>
+      <line x1="40" y1="4"  x2="40" y2="-4" stroke="#4EC9C0" stroke-width="2"/>
+      <circle cx="40" cy="-4" r="3" fill="#4EC9C0"/>
+      <line x1="40" y1="76" x2="40" y2="84" stroke="#4EC9C0" stroke-width="2"/>
+      <circle cx="40" cy="84" r="3" fill="#4EC9C0"/>
+      <text x="40" y="49" text-anchor="middle"
+        font-family="'Barlow', sans-serif" font-size="26" font-weight="700"
+        fill="#D4A843" letter-spacing="-1">BK</text>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Brian K</span>
+      <span class="nav-logo-sub">Developments</span>
+    </div>
+  </div>
+
+  <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul id="primary-navigation">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="brand.html">Brand</a></li>
+  </ul>
+</nav>
+
+<!-- Side Dots Navigation -->
+<div id="page-dots">
+  <div class="dot" onclick="window.location.href='index.html'"></div>
+  <div class="dot" onclick="window.location.href='about.html'"></div>
+  <div class="dot" onclick="window.location.href='skills.html'"></div>
+  <div class="dot active" onclick="window.location.href='projects.html'"></div>
+  <div class="dot" onclick="window.location.href='experience.html'"></div>
+  <div class="dot" onclick="window.location.href='contact.html'"></div>
+  <div class="dot" onclick="window.location.href='brand.html'"></div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     PROJECTS PAGE
+═══════════════════════════════════════ -->
+<div class="page-wrapper">
+  <div class="page-bg" style="background-image:url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1920&q=85&auto=format&fit=crop');"></div>
+  <div class="page-overlay" style="background: linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.88) 100%);"></div>
+
+  <div class="page-content" style="padding-top:5rem;">
+    <div class="section-eyebrow a1">What I've Built</div>
+    <h2 class="section-h2 a2">Selected <em>Projects</em></h2>
+
+    <div class="projects-grid a3">
+      <div class="project-tile">
+        <div class="project-tile-num">Project 01</div>
+        <h3>AgriConnect Platform</h3>
+        <p>Digital marketplace connecting Ugandan farmers to buyers, logistics, and real-time market pricing across East Africa.</p>
+        <div class="project-chips">
+          <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">PostgreSQL</span>
+        </div>
+      </div>
+      <div class="project-tile">
+        <div class="project-tile-num">Project 02</div>
+        <h3>HealthTrack Mobile App</h3>
+        <p>Cross-platform app for community health workers to record patient data and coordinate visits in low-connectivity areas.</p>
+        <div class="project-chips">
+          <span class="chip">React Native</span><span class="chip">Django</span><span class="chip">SQLite</span>
+        </div>
+      </div>
+      <div class="project-tile">
+        <div class="project-tile-num">Project 03</div>
+        <h3>EduFlow LMS</h3>
+        <p>Lightweight learning management system for East African secondary schools with offline content and progress tracking.</p>
+        <div class="project-chips">
+          <span class="chip">Next.js</span><span class="chip">MongoDB</span><span class="chip">Express</span>
+        </div>
+      </div>
+      <div class="project-tile">
+        <div class="project-tile-num">Project 04</div>
+        <h3>FinPulse Dashboard</h3>
+        <p>Real-time financial analytics for a microfinance institution — loan monitoring, client risk scoring, and reporting.</p>
+        <div class="project-chips">
+          <span class="chip">Vue.js</span><span class="chip">Python</span><span class="chip">MySQL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span class="page-counter"><span>04</span> / 07 — Projects</span>
+    <div class="nav-arrows">
+      <button class="nav-btn" onclick="window.location.href='skills.html'">← Prev</button>
+      <button class="nav-btn primary" onclick="window.location.href='experience.html'">Next →</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/nav.js"></script>
+<!-- cursor.js removed to restore default pointer -->
+</body>
+</html>

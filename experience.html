@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experience — Kabuye Brian</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&family=Barlow:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Custom cursor removed to restore default pointer -->
+
+<!-- ═══════════ NAVBAR ═══════════ -->
+<nav id="navbar">
+  <div class="nav-logo-wrap" onclick="window.location.href='index.html'">
+    <svg class="nav-logo-svg" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="40,4 72,22 72,58 40,76 8,58 8,22"
+        fill="#0D1526" stroke="#D4A843" stroke-width="2.5"/>
+      <line x1="72" y1="40" x2="80" y2="40" stroke="#D4A843" stroke-width="2"/>
+      <circle cx="80" cy="40" r="3" fill="#D4A843"/>
+      <line x1="8"  y1="40" x2="0"  y2="40" stroke="#D4A843" stroke-width="2"/>
+      <circle cx="0"  cy="40" r="3" fill="#D4A843"/>
+      <line x1="40" y1="4"  x2="40" y2="-4" stroke="#4EC9C0" stroke-width="2"/>
+      <circle cx="40" cy="-4" r="3" fill="#4EC9C0"/>
+      <line x1="40" y1="76" x2="40" y2="84" stroke="#4EC9C0" stroke-width="2"/>
+      <circle cx="40" cy="84" r="3" fill="#4EC9C0"/>
+      <text x="40" y="49" text-anchor="middle"
+        font-family="'Barlow', sans-serif" font-size="26" font-weight="700"
+        fill="#D4A843" letter-spacing="-1">BK</text>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Brian K</span>
+      <span class="nav-logo-sub">Developments</span>
+    </div>
+  </div>
+
+  <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul id="primary-navigation">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="experience.html" class="active">Experience</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="brand.html">Brand</a></li>
+  </ul>
+</nav>
+
+<!-- Side Dots Navigation -->
+<div id="page-dots">
+  <div class="dot" onclick="window.location.href='index.html'"></div>
+  <div class="dot" onclick="window.location.href='about.html'"></div>
+  <div class="dot" onclick="window.location.href='skills.html'"></div>
+  <div class="dot" onclick="window.location.href='projects.html'"></div>
+  <div class="dot active" onclick="window.location.href='experience.html'"></div>
+  <div class="dot" onclick="window.location.href='contact.html'"></div>
+  <div class="dot" onclick="window.location.href='brand.html'"></div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     EXPERIENCE PAGE
+═══════════════════════════════════════ -->
+<div class="page-wrapper">
+  <div class="page-bg" style="background-image:url('');"></div>
+  <div class="page-overlay" style="background: linear-gradient(135deg, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.38) 100%);"></div>
+
+  <div class="page-content">
+    <div class="exp-layout">
+      <div class="exp-sidebar">
+        <div class="section-eyebrow a1">Career</div>
+        <h2 class="section-h2 a2">Work <em>History</em></h2>
+        <p class="a3">Three years building products that matter — from freelance beginnings to leading development teams across Uganda.</p>
+      </div>
+
+      <div class="timeline a4">
+        <div class="tl-item">
+          <div class="tl-year">2023<br>– Present</div>
+          <div class="tl-info">
+            <h3>Software Developer</h3>
+            <div class="tl-company">Tech Solutions Uganda Ltd.</div>
+            <p>Leading development of enterprise web applications, managing a dev team, and architecting scalable systems. Reduced deployment time 60% via CI/CD pipelines.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2021<br>– 2023</div>
+          <div class="tl-info">
+            <h3>Junior Developer</h3>
+            <div class="tl-company">StartHub Kampala</div>
+            <p>Built and maintained full-stack applications for East African startups. Worked closely with product and design teams to ship user-centred features fast.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2020<br>– 2021</div>
+          <div class="tl-info">
+            <h3>Freelance Developer</h3>
+            <div class="tl-company">Independent</div>
+            <p>Delivered custom web solutions — e-commerce platforms, booking systems, and business websites — managing client relationships end-to-end.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span class="page-counter"><span>05</span> / 07 — Experience</span>
+    <div class="nav-arrows">
+      <button class="nav-btn" onclick="window.location.href='projects.html'">← Prev</button>
+      <button class="nav-btn primary" onclick="window.location.href='contact.html'">Next →</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/nav.js"></script>
+<!-- cursor.js removed to restore default pointer -->
+</body>
+</html>
